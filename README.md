@@ -22,3 +22,11 @@ the scene is drawn shape by shape at twice final size, box-downsampled
 for smooth edges, and PNG-encoded with zlib. Deterministic -- two runs
 produce byte-identical output. No AI image generators, no external
 assets, no text in the picture.
+
+## Scene notes
+
+Warm kitchen light through a window, bunting overhead, a framed
+landscape on the wall -- and in the foreground a glossy coffee river
+with steam still rising, a flipped saucer, and the pawprint trail
+that gives the whole game away. The joke is staged to read in one
+glance: spill first, paw second, denial last.
